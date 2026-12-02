@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pac-Man Classic</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <div><span class="label">PONTOS</span><strong id="score">0</strong></div>
+      <div><span class="label">FASE</span><strong id="level">1/3</strong></div>
+      <div><span class="label">VIDAS</span><strong id="lives">3</strong></div>
+    </header>
+    <div class="status">
+      <span id="power"></span><span id="turbo"></span>
+    </div>
+    <canvas id="game" aria-label="Jogo Pac-Man"></canvas>
+    <footer>Use as setas ou W A S D para jogar. P para pausar.</footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
